@@ -1,0 +1,40 @@
+# Python缓存及虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥与本地配置
+.env
+.env.*
+*.pem
+*.key
+
+# 研究数据及运行输出
+data/
+results/
+weights/
+logs/
+*.csv
+*.xlsx
+*.fasta
+*.fa
+*.log
+
+# 模型权重
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+
+# 压缩归档
+*.zip
+*.tar.gz
+
+# 系统文件
+.DS_Store
+Thumbs.db
